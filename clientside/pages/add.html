@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add student details</title>
+</head>
+<body>
+<form action="/submit" method="post">
+    <div class="formData flex flex-col gap-10">
+    <div class="name flex">
+    <label for="">Name:
+    <input type="text" name="name" id="name" placeholder="name">
+    </label>
+    </div>
+    <div class="rollno">
+        <label for="">RollNo:
+            <input type="number" name="rollno" id="rollno" placeholder="rollno">
+        </label>
+    </div>
+    <div class="dept">
+        <label for="">Department:
+            <input type="text" name="dept" id="dept" placeholder="Department">
+        </label>
+    </div>
+    <div class="email">
+        <label for="">Email:
+            <input type="email" name="email" id="email" placeholder="email">
+        </label>
+    </div>
+    <button type="submit" class="adddetails bg-green-700 mt-10">ADD Details</button>
+    </div>
+</form>    
+</body>
+</html>

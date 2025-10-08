@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT MANAGER</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body> 
+    <h1 class="details m-10 text-2xl text-red-500 font-bold text-center">STUDENT DETAILS</h1>
+    <h1 class="h1 mt-10"><a href="/pages/add.html" class=" p-3 ml-20 mt-20 rounded-xl no-underline bg-green-700  text-white justify-center items-center">ADD</a></h1>
+    <div>
+    <table>
+    <thead class="head flex  mt-10">
+    <tr>
+     <th>Name</th> 
+     <th>RollNo</th>
+     <th>Department</th>
+     <th>Email</th>
+     <th>Actions</th>
+     </tr>  
+     </thead>
+  
+   
+  
+<tbody id="students" class="students flex flex-col justify-center items-center gap-2 m-10">
+
+</tbody>
+  </table>
+</div>
+<script src="./js/index.js"></script>
+</body>
+</html>
